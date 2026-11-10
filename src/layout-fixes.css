@@ -1,0 +1,27 @@
+/* Keep the two theme variants on the same centered layout. */
+.hero-gallery{align-items:center!important;justify-content:center!important;align-self:center!important;animation:gallery-opacity .8s .2s both!important}
+.gallery-card{width:137px;height:104px;padding:0!important;border:0!important;border-radius:5px!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.gallery-card img{display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:4px;filter:drop-shadow(0 10px 14px rgba(25,35,50,.2))}
+.gallery-card:hover img{filter:drop-shadow(0 16px 18px rgba(25,35,50,.28))}
+.project-image.fit-contain{display:flex;align-items:center;justify-content:center;background:#e9edf2}
+.project-image.fit-contain img{width:100%;height:100%;object-fit:contain;transform:none!important;filter:none!important}
+.project-card:hover .project-image.fit-contain img{transform:none!important;filter:none!important}
+.project-featured .project-image.fit-contain{height:auto;aspect-ratio:2/1}
+html[data-theme=dark] .project-image.fit-contain{background:#171c25}
+html[data-theme=dark] .gallery-card{border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-theme=dark] .gallery-card img{filter:drop-shadow(0 10px 16px rgba(0,0,0,.45))}
+html[data-theme=dark] .gallery-card:hover img{filter:drop-shadow(0 16px 20px rgba(0,0,0,.58))}
+html[data-theme=light] .site-header,html[data-theme=dark] .site-header{min-height:60px;padding-left:23px;padding-right:12px}
+html[data-theme=light] .site-header nav,html[data-theme=dark] .site-header nav{gap:clamp(20px,2vw,30px)}
+html[data-theme=light] .site-header nav>a,html[data-theme=dark] .site-header nav>a{font-size:12px;white-space:nowrap}
+html[data-theme=light] .site-header nav .nav-contact,html[data-theme=dark] .site-header nav .nav-contact{min-height:42px;padding:0 17px;white-space:nowrap}
+.site-header .theme-toggle{width:36px;height:36px;flex-basis:36px;margin-left:2px}
+html[data-theme=light] .site-header nav .nav-contact:hover,html[data-theme=light] .site-header nav .nav-contact:focus-visible{background:#145fce;color:#fff}
+html[data-theme=light] .site-header nav .nav-contact:hover svg,html[data-theme=light] .site-header nav .nav-contact:focus-visible svg{color:#fff}
+html[data-theme=dark] .site-header nav .nav-contact:hover,html[data-theme=dark] .site-header nav .nav-contact:focus-visible{background:#145fce;color:#fff}
+html[data-theme=dark] .site-header nav .nav-contact:hover svg,html[data-theme=dark] .site-header nav .nav-contact:focus-visible svg{color:#fff}
+@keyframes gallery-opacity{from{opacity:0}to{opacity:1}}
+@media(max-width:900px) and (min-width:721px){html[data-theme=light] .site-header,html[data-theme=dark] .site-header{max-width:calc(100% - 24px);padding-left:15px;padding-right:9px}html[data-theme=light] .site-header nav,html[data-theme=dark] .site-header nav{gap:15px}html[data-theme=light] .site-header nav>a,html[data-theme=dark] .site-header nav>a{font-size:10px}}
+@media(max-width:720px){html[data-theme=light] .site-header,html[data-theme=dark] .site-header{min-height:52px;padding:5px 8px 5px 14px}html[data-theme=light] .site-header nav,html[data-theme=dark] .site-header nav{gap:0}html[data-theme=light] .site-header nav>a,html[data-theme=dark] .site-header nav>a{font-size:12px}.site-header .theme-toggle{margin:10px auto 0}.gallery-card{width:94px;height:76px}.gallery-card img{border-radius:3px}.gallery-one{transform:translateX(-145px) rotate(-17deg)}.gallery-two{transform:translateX(-97px) rotate(-12deg)}.gallery-three{transform:translateX(-49px) rotate(-6deg)}.gallery-four{transform:translateX(0) rotate(-1deg)}.gallery-five{transform:translateX(49px) rotate(6deg)}.gallery-six{transform:translateX(97px) rotate(12deg)}.gallery-seven{transform:translateX(145px) rotate(17deg)}}
+@media(max-width:360px){.gallery-card{width:82px;height:68px}}
+@media(prefers-reduced-motion:reduce){.hero-gallery{animation:none!important}}

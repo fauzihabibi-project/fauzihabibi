@@ -1,0 +1,2 @@
+.about-name{margin-top:18px;text-align:center;font:700 12px/1.5 'DM Mono',monospace;letter-spacing:.12em;color:var(--paper)}
+@media(max-width:720px){.about-name{font-size:11px;letter-spacing:.08em}}

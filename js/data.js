@@ -1,4 +1,4 @@
-const USER_DATA = {
+export const USER_DATA = {
   skills: [
     { name: 'Laravel', icon: 'https://cdn.simpleicons.org/laravel/FF2D20' },
     { name: 'Bootstrap', icon: 'https://cdn.simpleicons.org/bootstrap/7952B3' },
@@ -95,6 +95,37 @@ const USER_DATA = {
       tags: ['Laravel', 'Livewire', 'MySQL'],
       link: '#',
       github: '#'
+    },
+    {
+      id: '10',
+      title: 'Home Solselkab',
+      description: 'Website home Solselkab untuk menyajikan informasi dan akses layanan Kabupaten Solok Selatan.',
+      image: 'img/home-solselkab.png',
+      fit: 'contain',
+      website: 'https://home.solselkab.go.id/',
+      tags: ['Proyek Magang', 'Diskominfo Solok Selatan'],
+      link: '#',
+      github: ''
+    },
+    {
+      id: '11',
+      title: 'Sistem Antrian DPMPTSP',
+      description: 'Aplikasi sistem antrian untuk membantu pengelolaan alur layanan DPMPTSP.',
+      image: 'img/sistem-antrian-dpmptsp.png',
+      fit: 'contain',
+      tags: ['Proyek Magang', 'Diskominfo Solok Selatan'],
+      link: '#',
+      github: ''
+    },
+    {
+      id: '12',
+      title: 'Sipandu',
+      description: 'Aplikasi perizinan online untuk membantu proses pengajuan dan pemantauan perizinan secara digital.',
+      image: 'img/sipandu.png',
+      fit: 'contain',
+      tags: ['Proyek Magang', 'Diskominfo Solok Selatan'],
+      link: '#',
+      github: ''
     }
   ],
   certificates: [
