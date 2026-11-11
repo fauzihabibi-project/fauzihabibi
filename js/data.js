@@ -112,7 +112,6 @@ export const USER_DATA = {
       title: 'Sistem Antrian DPMPTSP',
       description: 'Aplikasi sistem antrian untuk membantu pengelolaan alur layanan DPMPTSP.',
       image: 'img/sistem-antrian-dpmptsp.png',
-      fit: 'contain',
       tags: ['Proyek Magang', 'Diskominfo Solok Selatan'],
       link: '#',
       github: ''
@@ -122,7 +121,6 @@ export const USER_DATA = {
       title: 'Sipandu',
       description: 'Aplikasi perizinan online untuk membantu proses pengajuan dan pemantauan perizinan secara digital.',
       image: 'img/sipandu.png',
-      fit: 'contain',
       tags: ['Proyek Magang', 'Diskominfo Solok Selatan'],
       link: '#',
       github: ''
