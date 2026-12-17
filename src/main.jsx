@@ -7,6 +7,7 @@ import './theme.css'
 import './hero.css'
 import './layout-fixes.css'
 import './about-name.css'
+import './certificate-documents.css'
 
 const navItems = [['Tentang', 'about'], ['Perjalanan', 'experience'], ['Keahlian', 'skills'], ['Proyek', 'projects'], ['Sertifikat', 'certificates']]
 
@@ -113,7 +114,7 @@ function App() {
 
       <section className="contact" id="contact"><div className="contact-glow"/><div className="contact-content"><Reveal><span className="eyebrow"><i/> ADA IDE MENARIK?</span><h2>Mari buat sesuatu<br/><em>yang berarti.</em></h2><p>Punya proyek, kolaborasi, atau sekadar ingin menyapa? Saya senang mendengar kabar darimu.</p><a className="button button-light" href="https://wa.me/6282233021251" target="_blank" rel="noreferrer">Mulai percakapan <Icon name="arrow"/></a></Reveal><div className="social-row">{USER_DATA.socials.map(s=><a href={s.url} key={s.name} target={s.name==='Email'?undefined:'_blank'} rel="noreferrer"><Icon name={s.name==='Github'?'github':s.name==='Linkedin'?'linkedin':s.name==='Instagram'?'instagram':'mail'}/>{s.name}<Icon name="arrow" size={13}/></a>)}</div></div><footer><a className="brand" href="#home" aria-label="Muhammad Fauzi Habibi"><span className="brand-name">MUHAMMAD FAUZI HABIBI</span></a><span>© {new Date().getFullYear()} MUHAMMAD FAUZI HABIBI</span><a href="#home">KEMBALI KE ATAS ↑</a></footer></section>
     </main>
-    {activeCertificate && <div className="certificate-modal" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveCertificate(null) }}><div className="certificate-dialog" role="dialog" aria-modal="true" aria-label={`Sertifikat ${activeCertificate.title}`}><button className="certificate-close" type="button" onClick={() => setActiveCertificate(null)} aria-label="Tutup sertifikat">×</button><img src={activeCertificate.image} alt={`Sertifikat ${activeCertificate.title} dari ${activeCertificate.issuer}`}/><div className="certificate-modal-caption"><span>{activeCertificate.issuer}</span><strong>{activeCertificate.title}</strong></div></div></div>}
+    {activeCertificate && <div className="certificate-modal" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveCertificate(null) }}><div className="certificate-dialog" role="dialog" aria-modal="true" aria-label={`Sertifikat ${activeCertificate.title}`}><button className="certificate-close" type="button" onClick={() => setActiveCertificate(null)} aria-label="Tutup sertifikat">×</button>{activeCertificate.document ? <iframe src={activeCertificate.document} title={`Dokumen sertifikat ${activeCertificate.title}`} /> : <img src={activeCertificate.image} alt={`Sertifikat ${activeCertificate.title} dari ${activeCertificate.issuer}`}/>}<div className="certificate-modal-caption"><span>{activeCertificate.issuer}</span><strong>{activeCertificate.title}</strong></div></div></div>}
   </>
 }
 

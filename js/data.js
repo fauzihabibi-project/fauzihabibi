@@ -161,6 +161,29 @@ export const USER_DATA = {
       issuer: 'Dicoding',
       image: 'img/sertifikat5.png',
       description: 'Available at Dicoding on Tuesday, November 4, 2025.'
+    },
+    {
+      id: '6',
+      title: 'JavaScript Essentials 1',
+      issuer: 'Cisco Networking Academy · OpenEDG JavaScript Institute',
+      image: 'certificates/javascript-essentials-1-preview.png',
+      document: 'certificates/javascript-essentials-1.pdf',
+      description: 'Statement of Achievement, diterbitkan 14 Februari 2026.'
+    },
+    {
+      id: '7',
+      title: 'Python Developer',
+      issuer: 'Sololearn',
+      image: 'certificates/python-certificate-preview.png',
+      document: 'certificates/python-certificate.pdf',
+      description: 'Course Certificate, diterbitkan 1 Juni 2026.'
+    },
+    {
+      id: '8',
+      title: 'Praktik Kerja Lapangan / Magang',
+      issuer: 'Diskominfo Kabupaten Solok Selatan',
+      image: 'certificates/sertifikat-magang-diskominfo.jpeg',
+      description: '3 Agustus - 13 November 2026 · DIV Teknologi Rekayasa Perangkat Lunak.'
     }
   ],
   socials: [
